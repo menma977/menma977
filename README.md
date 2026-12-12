@@ -1,5 +1,3 @@
-# Wisnu Putra Dewa
-
 Senior Backend Engineer — 9+ years building production systems for enterprise HR,
 healthcare, recruitment, incentive, and crypto platforms.
 
